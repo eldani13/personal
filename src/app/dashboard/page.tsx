@@ -8,7 +8,7 @@ export default function DashboardPage() {
   const motivationalImage = PlaceHolderImages.find((img) => img.id === 'motivation-1');
 
   return (
-    <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+    <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
       <Card className="col-span-1 md:col-span-2">
         <CardHeader>
           <CardTitle className="font-headline">Motivation of the Day</CardTitle>
@@ -38,14 +38,14 @@ export default function DashboardPage() {
           <CardDescription>How are you feeling today?</CardDescription>
         </CardHeader>
         <CardContent className="flex items-center justify-around">
-          <Button variant="ghost" size="icon" className="h-16 w-16 rounded-full hover:bg-accent">
-            <Smile className="h-10 w-10 text-green-500" />
+          <Button variant="ghost" size="icon" className="h-12 w-12 rounded-full hover:bg-accent md:h-16 md:w-16">
+            <Smile className="h-8 w-8 text-green-500 md:h-10 md:w-10" />
           </Button>
-          <Button variant="ghost" size="icon" className="h-16 w-16 rounded-full hover:bg-accent">
-            <Meh className="h-10 w-10 text-yellow-500" />
+          <Button variant="ghost" size="icon" className="h-12 w-12 rounded-full hover:bg-accent md:h-16 md:w-16">
+            <Meh className="h-8 w-8 text-yellow-500 md:h-10 md:w-10" />
           </Button>
-          <Button variant="ghost" size="icon" className="h-16 w-16 rounded-full hover:bg-accent">
-            <Frown className="h-10 w-10 text-red-500" />
+          <Button variant="ghost" size="icon" className="h-12 w-12 rounded-full hover:bg-accent md:h-16 md:w-16">
+            <Frown className="h-8 w-8 text-red-500 md:h-10 md:w-10" />
           </Button>
         </CardContent>
       </Card>
