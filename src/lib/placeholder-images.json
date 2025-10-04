@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "motivation-1",
+      "description": "A scenic mountain landscape at sunrise, conveying inspiration.",
+      "imageUrl": "https://images.unsplash.com/photo-1585215148712-c6505c99c392?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb3VudGFpbiUyMHN1bnJpc2V8ZW58MHx8fHwxNzU5NTU0MTAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain sunrise"
+    }
+  ]
 }
